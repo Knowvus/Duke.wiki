@@ -7,3 +7,6 @@
 - [Cloud Flare](https://Cloudflare.com)           -  Hosting
 - [Github](https://Github.com/Knowvus.com)        -  Codebase + CI/CD
 - [Docker](https://Docker.com)                    -  Containerization  Deployment
+
+## ANALYTICS
+[DigitalOcean Droplet Dashboard](https://cloud.digitalocean.com/droplets/432930371/graphs?i=4c3700&period=hour)
