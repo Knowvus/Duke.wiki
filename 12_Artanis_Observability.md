@@ -1,6 +1,4 @@
-# Observability
-
-$# How To
+# How To
 
 ## Current Milestones
 [ ] Monitor Duke Endpoints, Startup
