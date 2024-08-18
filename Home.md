@@ -1,26 +1,30 @@
-Welcome to the Duke_rs wiki!
+Welcome to the Duke_rs Wiki! 
 
-# Infrastructure
+[CONFIGURATION](#configuration) | [LOCAL TESTING](#local-testing) | [REVIEW SECRETS](#review-secrets)
 
-Github Actions
-Rust
-Digital Ocean
-Infisical
-Docker
-Linux 86x64amd
+# CONFIGURATION
+## Infrastructure
+- Github Actions
+- Rust
+- Digital Ocean
+- Infisical
+- Docker
+
+## Platforms
+- Deployment: Linux 86x64amd
+- Local: Mac Sequoia
 
 # LOCAL TESTING
 Run the Server Locally:
 ```
 cargo run
 ```
-
 Send Endpoint POST
 ```
 Access http://localhost:3030/reverse via Postman or curl to test.
 ```
 
-# Review Secrets
+# REVIEW SECRETS
 ```
 infisical secrets --env=prod
 ```
