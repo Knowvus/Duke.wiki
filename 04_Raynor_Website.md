@@ -1,5 +1,6 @@
 # Milestones
-[ ] Landing Page (1 Pane)
+[ ] Landing Page
+
     [ ] Navbar at Top
     [ ] Submit Email Early Access
     [ ] Callout
@@ -7,4 +8,4 @@
     [ ] Login Button
 
 # v2
-    [ ] 3 Feature Cards with 3 Images
+    [ ] 3x Feature Cards each with Images
