@@ -17,6 +17,8 @@ Welcome to the Duke_rs Wiki!
     [ ] Kerrigan - PostgresDB
     [ ] Raynor - Website [Download Modal]
     [ ] Overmind - Modal
+        - Streaming [Kafka]
+        - Measure Latency, Bandwidth, etc for each input medium
     [ ] Duran - Platform
        - OpenAPI - [Swagger]
 
