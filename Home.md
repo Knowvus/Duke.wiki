@@ -8,6 +8,14 @@ Welcome to the Duke_rs Wiki!
 
 [Resources](#RESOURCES)
 
+## MILESTONES
+
+    [ ] Duke - Server
+    [ ] Artanis - Observability
+    [ ] Kerrigan - PostgresDB
+    [ ] Raynor - Website [Download Modal]
+    [ ] Overmind - Modal
+
 ## COMPONENTS
 
 | Category       | Component | Description | Server Details | Cost |
