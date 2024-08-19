@@ -1,3 +1,10 @@
+# MILESTONES
+
+[ ] Add welcome message to service upon connecting
+[ ] display curl command options
+[ ] Pre-Create short-script shell commands
+[ ] Add Swagger.ui for auto-endpoint detection (OpenAPI)
+
 [CONFIGURATION](#configuration) | [LOCAL TESTING](#local-testing) | [REVIEW SECRETS](#review-secrets)
 
 # CONFIGURATION
