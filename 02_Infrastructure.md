@@ -1,8 +1,12 @@
 # MILESTONES
 
-[ ] Add welcome message to service upon connecting
-[ ] display curl command options
-[ ] Pre-Create short-script shell commands
+[ ] Add Message to Service Upon Connecting
+    - Welcome to Duke - Server.  Available Endpoints are as follows:
+[ ] Display Curl Commands:
+    - curl -X POST http://68.183.104.79:8080/create_user -d "mkaminski1337@Gmail.com"
+    - curl -X POST http://68.183.104.79:8080/create_task -d "Hello, World!"
+[ ] Duran: Shell Commands:
+    - curl -X POST http://IP_ADDRESS:PORT/ENDPOINT MOD INPUT
 [ ] Add Swagger.ui for auto-endpoint detection (OpenAPI)
 
 [CONFIGURATION](#configuration) | [LOCAL TESTING](#local-testing) | [REVIEW SECRETS](#review-secrets)
