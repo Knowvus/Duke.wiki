@@ -2,6 +2,8 @@ Welcome to the Duke_rs Wiki!
 
 ## OVERVIEW
 
+[Milestones](#MILESTONES)
+
 [Components](#COMPONENTS) 
 
 [Architectural Decision Review](#ADR) 
