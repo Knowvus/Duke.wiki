@@ -15,6 +15,8 @@ Welcome to the Duke_rs Wiki!
     [ ] Kerrigan - PostgresDB
     [ ] Raynor - Website [Download Modal]
     [ ] Overmind - Modal
+    [ ] Duran - Platform
+       - OpenAPI - [Swagger]
 
 ## COMPONENTS
 
