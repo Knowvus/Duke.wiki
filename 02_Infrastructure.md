@@ -1,3 +1,5 @@
+[MILESTONES](#milestones) | [CONFIGURATION](#configuration) | [LOCAL TESTING](#local-testing) | [REVIEW SECRETS](#review-secrets)
+
 # MILESTONES
 ```
 [ ] Add Message to Service Upon Connecting
@@ -9,7 +11,6 @@
     - curl -X POST http://IP_ADDRESS:PORT/ENDPOINT MOD INPUT
 [ ] Add Swagger.ui for auto-endpoint detection (OpenAPI)
 ```
-[CONFIGURATION](#configuration) | [LOCAL TESTING](#local-testing) | [REVIEW SECRETS](#review-secrets)
 
 # CONFIGURATION
 ## Infrastructure
