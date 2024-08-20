@@ -21,6 +21,8 @@ Welcome to the Duke_rs Wiki!
         - Measure Latency, Bandwidth, etc for each input medium
     [ ] Duran - Platform
        - OpenAPI - [Swagger]
+       [ ] Leveraging Swagger should be as easy as a port connection occurring
+       [ ] Class/Feature Diagrams - [TBD]
 
 ## COMPONENTS
 
