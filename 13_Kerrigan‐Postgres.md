@@ -10,7 +10,7 @@
       - [ ] Require Any string
 
 ## DEPLOYMENT STATUS
-[![Build and Deploy](https://github.com/Knowvus/Kerrigan/actions/workflows/build_and_deploy.yaml/badge.svg)](https://github.com/Knowvus/Kerrigan/actions/workflows/build_and_deploy.yaml)
+[![Build and Deploy Docker Image](https://github.com/Knowvus/Kerrigan_rs/actions/workflows/deploy.yml/badge.svg)](https://github.com/Knowvus/Kerrigan_rs/actions/workflows/deploy.yml)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## SUMMARY
 ## Overview## Overview
