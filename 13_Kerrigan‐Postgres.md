@@ -1,11 +1,13 @@
-# How To
-
-
-
 # Current Milestones
-[ ] Setup User Table
-[ ] Setup Task Table
 
+- [ ] Setup User Table
+- [ ] Setup Task Table
+- [ ] Confirm Inbound Server Requests can be Recieved & Processed
+   - [ ] Create User
+      - [ ] Prevent Duplicates
+      - [ ] Require Valid Email Address Format
+   - [ ] Create Task
+      - [ ] Require Any string
 
 ## DEPLOYMENT STATUS
 [![Build and Deploy](https://github.com/Knowvus/Kerrigan/actions/workflows/build_and_deploy.yaml/badge.svg)](https://github.com/Knowvus/Kerrigan/actions/workflows/build_and_deploy.yaml)
