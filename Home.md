@@ -26,13 +26,13 @@ Welcome to the Duke_rs Wiki!
 
 ## COMPONENTS
 
-| Category       | Component | Description | Server Details | Cost |
-|----------------|-----------|-------------|----------------|------|
-| Infrastructure | [Duke](https://github.com/Knowvus/Duke) | Server | Container - Droplet: 1vCPU / 512MB / 10 GB Disk / 0.5 TB / Ubuntu 24.04 (LTS) x64 | $4/mo + $0.018/hr |
+| Category       | Status | Component | Description | Server Details | Cost |
+|----------------|--------|-----------|-------------|----------------|------|
+| Infrastructure | [![Build and Deploy Docker Image](https://github.com/Knowvus/Duke_rs/actions/workflows/deploy.yml/badge.svg)](https://github.com/Knowvus/Duke_rs/actions/workflows/deploy.yml) | [Duke](https://github.com/Knowvus/Duke) | Server | Container - Droplet: 1vCPU / 512MB / 10 GB Disk / 0.5 TB / Ubuntu 24.04 (LTS) x64 | $4/mo + $0.018/hr |
 | Features       | [Tassadar](https://github.com/Knowvus/Tassadar) | Knowledge Framework | NPU | N/A |
 | Frame Processing | [Fenix](https://github.com/Knowvus/Fenix) | Frame Processing, Semantic Process & Vector Embedding | GPU | N/A |
 | Modal| [Overmind](https://github.com/Knowvus/Overmind) | Modal Recorder | N/A | N/A |
-| Storage        | [Kerrigan](https://github.com/Knowvus/Kerrigan) | Postgres | Container - Droplet: 1vCPU / 2GB / 50 GB Disk / 2 TB / Ubuntu 24.04 (LTS) x64 | $12/mo + $0.018/hr |
+| Storage        | [![Build and Deploy Docker Image](https://github.com/Knowvus/Kerrigan_rs/actions/workflows/deploy.yml/badge.svg)](https://github.com/Knowvus/Kerrigan_rs/actions/workflows/deploy.yml) | [Kerrigan](https://github.com/Knowvus/Kerrigan) | Postgres | Container - Droplet: 1vCPU / 2GB / 50 GB Disk / 2 TB / Ubuntu 24.04 (LTS) x64 | $12/mo + $0.018/hr |
 | Observability  | [Artanis](https://github.com/Knowvus/Artanis) | Observability | 1vCPU / 512MB / 10 GB Disk / 0.5 TB / Ubuntu 24.04 (LTS) x64 | $4/mo + $0.018/hr |
 | Platform | [Duran](https://github.com/Knowvus/Duran) | CICD Automation | N/A | N/A |
 
