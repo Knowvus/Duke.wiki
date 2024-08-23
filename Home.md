@@ -1,22 +1,41 @@
 Welcome to the Duke_rs Wiki!
 
 ## OVERVIEW
-
-[Milestones](#MILESTONES)
-
-[Components](#COMPONENTS) 
-
-[Architectural Decision Review](#ADR) 
-
-[Resources](#RESOURCES)
+- [Milestones](#MILESTONES)
+- [Components](#COMPONENTS) 
+- [Architectural Decision Review](#ADR) 
+- [Resources](#RESOURCES)
 
 ## MILESTONES
 
-    [ ] Duke - Server
+### Phase 1
+
+   - [ ] Duke - Server
+       - [ ] /create-user
+       - [ ] /create-task
+   - [ ] Kerrigan - PostgresDB
+       - [ ] Create Users Table
+       - [ ] Create Tasks Table
+   - [ ] Integrate - CRUD
+       - [ ] Create_User
+       - [ ] Create_Task 
     [ ] Artanis - Observability
-    [ ] Kerrigan - PostgresDB
-    [ ] Raynor - Website [Download Modal]
-    [ ] Overmind - Modal
+       - [ ] Service Start Up
+       - [ ] Service Shut Down
+       - [ ] Duke Logs
+       - [ ] Kerrigan Logs
+
+### Phase 2
+    [ ] Raynor - Website
+       - [ ] UI
+           - [ ]
+       - [ ] Duke - Endpoints
+           - [ ] /create-user
+       - [ ] Download Text File [Replace with Modal]
+    [ ] Integrate Endpoints
+    [ ] E2E Testing [Raynor, Duke, Kerrigan]
+
+[ ] Overmind - Modal
         - Streaming [Kafka]
         - Measure Latency, Bandwidth, etc for each input medium
     [ ] Duran - Platform
