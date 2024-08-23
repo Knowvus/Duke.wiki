@@ -10,12 +10,12 @@ Welcome to the Duke_rs Wiki!
 
 ### Phase 1
 
-   - [ ] Duke - Server
-       - [ ] /create-user
-       - [ ] /create-task
-   - [ ] Kerrigan - PostgresDB
-       - [ ] Create Users Table
-       - [ ] Create Tasks Table
+   - [x] Duke - Server
+       - [x] /create-user
+       - [x] /create-task
+   - [x] Kerrigan - PostgresDB
+       - [x] Create Users Table
+       - [x] Create Tasks Table
    - [ ] Integrate - CRUD
        - [ ] Create_User
        - [ ] Create_Task 
