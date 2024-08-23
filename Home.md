@@ -43,6 +43,9 @@ Welcome to the Duke_rs Wiki!
        [ ] Leveraging Swagger should be as easy as a port connection occurring
        [ ] Class/Feature Diagrams - [TBD]
 
+# Infra Update
+[ ] Kubernetes or Dockerswarm
+
 ## COMPONENTS
 
 | Category       | Status | Component | Description | Server Details | Cost |
