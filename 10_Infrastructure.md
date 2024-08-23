@@ -19,7 +19,7 @@
 - Digital Ocean
 - Infisical
 - Docker
-
+- Depot <PENDING - Enhances
 ## Platforms
 - Deployment: Linux 86x64amd
 - Local: Mac Sequoia
@@ -27,6 +27,8 @@
 # LOCAL TESTING
 Run the Server Locally:
 ```
+cargo clean
+cargo build
 cargo run
 ```
 Send Endpoint POST
@@ -34,12 +36,12 @@ Send Endpoint POST
 Access http://localhost:3030/reverse via Postman or curl to test.
 ```
 
-# REVIEW SECRETS
+# Docker
+
 ```
-infisical secrets --env=prod
-```
-Other Envs:
-```
-staging
-dev
+docker ps | Lists active containers
+docker ps -a | Lists all containers
+docker stop [container name] | Stops container
+docker rm [container name] | Removes container (Must be stopped first)
+docker logs [container name] | Review docker logs
 ```
